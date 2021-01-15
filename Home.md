@@ -1,4 +1,3 @@
-[click here to go to google ](https://www.google.com)Welcome to the Prajwal-g-kerudi wiki!
 
 #  # ENGINEERING EXPLORATION
 ##  decision making
@@ -12,6 +11,8 @@
 
  * ITEM 1
  * ITEM 2
+![ Image of the Nature](https://therightsofnature.org/wp-content/uploads/2018/01/turkey-3048299_1920-1366x550.jpg)
+
 
 
  
