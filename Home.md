@@ -1,4 +1,4 @@
-![ Image of the Nature](https://github.com/Prajwalkerudi24/Prajwal-g-kerudi/blob/main/nature12.jpg?raw=true)
+![bmw ](https://github.com/Prajwalkerudi24/Prajwal-g-kerudi/blob/main/car.jpg?raw=true)![ Image of the Nature](https://github.com/Prajwalkerudi24/Prajwal-g-kerudi/blob/main/nature12.jpg?raw=true)
 #  # ENGINEERING EXPLORATION
 ##  decision making
 ![d making](https://github.com/Prajwalkerudi24/Prajwal-g-kerudi/blob/main/Screenshot%20(14).png?raw=true)
