@@ -13,6 +13,12 @@
  * ITEM 2
 ![ Image of the Nature](https://therightsofnature.org/wp-content/uploads/2018/01/turkey-3048299_1920-1366x550.jpg)
 
+|students|grade|marks|behaviour|
+|---|---|---|---|
+|RAJ|A|10|GOOD|
+|B|B|9|AVG|
 
 
+# AUTOMATED AMBU BAG
+![image of a a b](https://d1jhm577bx9zey.cloudfront.net/admin/public/getimage.ashx?Crop=0&Image=/Files/Images/ambu/products/anaesthesia/mark-iv-large.jpg&Format=jpg&Width=639&Height=477&Quality=75&donotupscale=true)
  
